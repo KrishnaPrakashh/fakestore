@@ -1,0 +1,96 @@
+<main class="container my-5">
+
+  <h1 class="text-center mb-5">Contact Us</h1>
+
+  <div class="row g-4 align-items-stretch">
+
+    <!-- LEFT: ACCORDION -->
+    <div class="col-lg-6">
+
+      <div class="accordion accordion-flush" id="contactAccordion">
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+              data-bs-toggle="collapse" data-bs-target="#accOne">
+                What is Vikha's response time?
+            </button>
+          </h2>
+          <div id="accOne" class="accordion-collapse collapse"
+               data-bs-parent="#contactAccordion">
+            <div class="accordion-body">
+              Vikha usually responds to inquiries within 24–48 hours. Urgent queries may take slightly less time depending on volume.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+              data-bs-toggle="collapse" data-bs-target="#accTwo">
+              Does Vikha offer support on weekends?
+            </button>
+          </h2>
+          <div id="accTwo" class="accordion-collapse collapse"
+               data-bs-parent="#contactAccordion">
+            <div class="accordion-body">
+              Our live support is available Monday to Friday. You can leave a message or email us during weekends, and we will respond promptly on the next business day.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button"
+              data-bs-toggle="collapse" data-bs-target="#accThree">
+              What should I do if I don’t receive a response?
+            </button>
+          </h2>
+          <div id="accThree" class="accordion-collapse collapse"
+               data-bs-parent="#contactAccordion">
+            <div class="accordion-body">
+              If you haven’t received a reply within 48 hours, please check your spam/junk folder. If the message is not there, contact us again at mail or call so we can follow up.
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT: CONTACT FORM -->
+    <div class="col-lg-6">
+
+      <form class="card p-4 shadow-sm h-100">
+
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" placeholder="Enter your name" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" placeholder="Enter your email" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-control" placeholder="Optional">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Message</label>
+          <textarea class="form-control" rows="4" placeholder="Type your message" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-success w-100 mt-auto">
+          Send Message
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+
+</main>
